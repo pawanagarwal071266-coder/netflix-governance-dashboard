@@ -1,21 +1,30 @@
-# Netflix Corporate Governance & Ethical Practices Dashboard
+# Netflix — Behind the Screen
 
-## Publish on GitHub Pages
-1. Sign in to GitHub and create a **public** repository, for example `netflix-governance-dashboard`.
-2. Upload `index.html` to the repository root (not inside another folder).
-3. Open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/(root)`, then click **Save**.
-6. Wait for GitHub Pages to publish. The live URL will appear on the Pages settings screen.
+A cinematic, interactive governance storytelling website for an academic Corporate Governance & Ethical Practices project.
 
-## Preview locally
-Open `index.html` in Chrome or Edge. An internet connection is needed for Chart.js and Google Fonts.
+## Replace the current GitHub Pages site
+1. Open your existing GitHub repository `netflix-governance-dashboard`.
+2. Open `index.html`, click the pencil (Edit) icon.
+3. Replace all existing code with the contents of this new `index.html`.
+4. Commit changes to `main`. GitHub Pages will redeploy automatically.
+5. Refresh the published site after the deployment completes.
 
-## Data interpretation
+Alternatively, upload this `index.html` and confirm replacing the existing file.
+
+## Interactive features
+- Stakeholder selector changes the explanatory narrative and reorders navigation.
+- Tabs open distinct storytelling pages.
+- Play guided tour automatically walks through the sections.
+- Motion can be switched off.
+- Committee chart bars are clickable and reveal the committee's oversight focus.
+- Charts include hover tooltips.
+- Responsive layout for desktop and mobile.
+
+## Design and evidence notes
+- Entertainment titles are referenced as creative metaphors only. The poster-style cards are original CSS compositions, not official Netflix key art.
 - Board composition is a 2026 proxy-date snapshot.
-- Board and committee meetings refer to calendar year 2025.
-- CEO compensation and pay ratios refer to 2025 proxy disclosures.
-- ESG indicators refer to Netflix's 2025 ESG report.
+- Board and committee meetings, executive pay and ratios refer to 2025 proxy disclosures.
+- ESG metrics refer to Netflix's 2025 ESG report.
 - NPD means Not Publicly Disclosed in the reviewed source set; it does not mean zero.
-- No numeric risk heatmap, cyber incident count, whistleblower case count, investigation outcome count or audit closure rate has been invented.
-- Before academic submission, add precise PDF page references/citations from your source documents.
+- No numeric risk heatmap or unreported incident counts have been invented.
+- Chart.js and Google Fonts load from CDNs, so the hosted site requires internet access.
