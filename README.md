@@ -1,30 +1,30 @@
-# Netflix — Behind the Screen
+# Netflix Governance Intelligence — Analytical Dashboard v3
 
-A cinematic, interactive governance storytelling website for an academic Corporate Governance & Ethical Practices project.
+This version is designed as an analytical dashboard rather than a presentation website.
 
-## Replace the current GitHub Pages site
-1. Open your existing GitHub repository `netflix-governance-dashboard`.
-2. Open `index.html`, click the pencil (Edit) icon.
-3. Replace all existing code with the contents of this new `index.html`.
-4. Commit changes to `main`. GitHub Pages will redeploy automatically.
-5. Refresh the published site after the deployment completes.
+## Publish
+1. Open your existing GitHub repository.
+2. Open `index.html` and choose Edit (pencil).
+3. Replace the complete file contents with this `index.html`.
+4. Commit directly to `main`.
+5. Wait for GitHub Pages to deploy, then hard-refresh the site (Ctrl+F5).
 
-Alternatively, upload this `index.html` and confirm replacing the existing file.
+## Interactions
+- Sidebar navigation switches analytical pages.
+- Overview chart clicks navigate to the relevant theme.
+- Board composition chart clicks navigate to Board analysis and show interpretation.
+- Committee bars are clickable and update the committee explanation.
+- ESG emissions selector switches between total emissions trend and 2025 scope breakdown.
+- Evidence explorer supports text search and classification filters; select a row to inspect context.
+- Ethics table rows are selectable and explain the disclosure status.
 
-## Interactive features
-- Stakeholder selector changes the explanatory narrative and reorders navigation.
-- Tabs open distinct storytelling pages.
-- Play guided tour automatically walks through the sections.
-- Motion can be switched off.
-- Committee chart bars are clickable and reveal the committee's oversight focus.
-- Charts include hover tooltips.
-- Responsive layout for desktop and mobile.
-
-## Design and evidence notes
-- Entertainment titles are referenced as creative metaphors only. The poster-style cards are original CSS compositions, not official Netflix key art.
-- Board composition is a 2026 proxy-date snapshot.
-- Board and committee meetings, executive pay and ratios refer to 2025 proxy disclosures.
-- ESG metrics refer to Netflix's 2025 ESG report.
-- NPD means Not Publicly Disclosed in the reviewed source set; it does not mean zero.
-- No numeric risk heatmap or unreported incident counts have been invented.
-- Chart.js and Google Fonts load from CDNs, so the hosted site requires internet access.
+## Data integrity
+- Board size/composition: 2026 proxy-date snapshot.
+- Board and committee meeting activity: calendar year 2025.
+- CEO compensation and pay ratios: 2025 proxy disclosures.
+- ICFR: 2025 Form 10-K.
+- ESG metrics: 2025 ESG report.
+- NPD means not publicly disclosed in the reviewed source set, not zero.
+- The theme chart counts are navigation/index counts for the dashboard's curated evidence categories, not a disclosure completeness score.
+- No risk heatmap, incident counts or closure rates are fabricated.
+- Chart.js and Google Fonts use CDNs and require an internet connection.
